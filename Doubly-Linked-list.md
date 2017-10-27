@@ -8,6 +8,6 @@
    * It is able to navigate in both direction.
 
 ## Implementation
-   * **C**
+   * **[C](https://github.com/hjhng125/Data-Structure/blob/master/%EC%86%8C%EC%8A%A4.c)**
 
    
