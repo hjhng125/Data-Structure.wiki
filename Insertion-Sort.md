@@ -14,11 +14,11 @@
    * It repeat cycle (n-1)th.(n-1번 반복됩니다.)
 
 ### Process
-   * 1.Store key temporary value and compare with previous index. If previous value bigger than key, It is copied 
+   * 1. Store key temporary value and compare with previous index. If previous value bigger than key, It is copied 
         position where key is existed. And put the temporary value front of the copied value.
         (비교할 키 값(초기 배열의 두번째 값)을 임시변수에 저장하고 앞의 값과 비교하여 앞의 값이 크면 키값이 있던 위치로 복사합니다.) 
         그리고 임시 변수에 저장한 값을 복사된 값의 앞에 넣어 줍니다.(초기 맨앞)
-   * 2.Next index value is stored like 1. And it compares with value of previous index to insert at appropriate position
+   * 2. Next index value is stored like 1. And it compares with value of previous index to insert at appropriate position
         (그 다음 값을 1.처럼 임시변수에 저장하고 전 인덱스 값들과 비교해주면서 적절한 위치를 찾아 삽입합니다.)  
 
 ### Time Complexity
