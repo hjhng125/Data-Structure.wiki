@@ -23,3 +23,6 @@
 
 ### Time Complexity
    * O(n^2) = n(n-1)/2
+
+### Implementation
+   * [C](https://github.com/hjhng125/Data-Structure/blob/master/Insertion_sort.cpp)
