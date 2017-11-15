@@ -4,6 +4,7 @@
    * Quick Sort is given name because sorting speed is fast.
    * Quick Sort sends smaller number than pivot to it's left side and bigger number than pivot to it's right side.
    * Quick Sort decreases size of list to half when the process is over one-time. (한번 하고 나면 크기가 반으로 줆) 
+   * Divide and conquer.
 
 ### Process
    * 1. Set the pivot on the un-ordered list. (pivot 설정)
