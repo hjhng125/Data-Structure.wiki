@@ -1,8 +1,8 @@
 ## Selection Sort
 
 ### Description
-   * Selection sort is method of selecting maximum and minimum value of array list and repeating the operation to forward     
-     or backward until sorted the array list. 
+   * Selection sort is method of selecting maximum and minimum value of array list and repeating the operation to 
+     forward or backward until sorted the array list. 
      (선택정렬은 나열된 것들의 최소값이나 최대값을 선택하여 앞쪽 혹은 뒤쪽으로 보내는 작업을 반복하여 최종적으로 크기 순서대로 정렬
       하는 방식입니다.)
    * Selection sort is in-place algorithm.
