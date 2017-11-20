@@ -1,7 +1,8 @@
 ## Heap Sort
 ### Description
-   * Heap sort is algorithm using Heap tree. 
+   * Heap Sort is algorithm using Heap tree. 
    * If you use maximum heap, sorted ascending order and if you use minimum heap, sorted descending order.
+   * Heap Sort isn't stable sort.
   
 ### Process
    * First you must make heap tree.
