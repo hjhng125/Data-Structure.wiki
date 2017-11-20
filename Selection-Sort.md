@@ -7,6 +7,7 @@
       하는 방식입니다.)
    * Selection sort is in-place algorithm.
      (선택정렬은 제자리 정렬 알고리즘의 하나이다.)
+   * Selection sort isn't stable sort.
 
 ### Process
    * 1. Select maximum or minimum value of array list.
