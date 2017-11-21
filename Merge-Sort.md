@@ -2,11 +2,11 @@
 
 ### Description
    * Merge Sort divides the entire list into one unit and then arranges units by merging.
-   * Devide and Conquer.
+   * Divide and Conquer.
 
 ### Process
-   *
-   *
+   * The list must be divided until they become one unit. 
+   * You compare the units divide
    *
 
 ### Time complexity
