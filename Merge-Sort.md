@@ -6,8 +6,8 @@
 
 ### Process
    * The list must be divided until they become one unit. 
-   * You compare the units divide
-   *
+   * You compare the units divided then merge the units after sort.
+   * Repeat above process until entire list is sorted.
 
 ### Time complexity
    * O(nlogn)
