@@ -12,6 +12,7 @@
      (선택 정렬과 거품정렬과 같은 O(n^2)과 비교하여 보다 빠르고 안정정렬이며 in-place 알고리즘이다.)
      (in-place 알고리즘 : 정렬 알고리즘에서 입력한 배열 이외의 추가 기억장소의 수가 상수개를 넘지 않는 알고리즘.) 
    * It repeat cycle (n-1)th.(n-1번 반복됩니다.)
+   * 배열의 크기가 작은 경우와 이미 정렬되어있는 배열일 경우에 효율이 좋다. 
 
 ### Process
    * 1. Store key temporary value and compare with previous index. If previous value bigger than key, It is copied 
