@@ -24,4 +24,4 @@
    * right
 
 ### Implementation
-   * [C](https://github.com/hjhng125/Data-Structure/blob/master/Quick_sort.cpp)
+   * [C](https://github.com/hjhng125/Data-Structure/blob/master/Sort/Quick_sort.cpp)
